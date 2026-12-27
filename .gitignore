@@ -1,0 +1,26 @@
+# Local reference copy of the OSER roadmap (1.5 MB)
+reference/
+
+# Compiled outputs & debug artifacts
+*.o
+*.a
+*.so
+*.dylib
+*.out
+*.d
+*.dSYM/
+build/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+core
+vgcore.*
+
+# Common temporary test output
+*.tmp
+result.txt
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
