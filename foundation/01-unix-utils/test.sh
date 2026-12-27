@@ -18,7 +18,7 @@ run_test() {
 
     local ok=1
 
-    if ! ./say "$@" >"$out" 2>"$err"; then # pattern: if ! cmd then error
+    if ! ./build/say "$@" >"$out" 2>"$err"; then # pattern: if ! cmd then error
         printf 'FAIL [%s]: non-zero exit status (%d)\n' "$name" "$?"
         ok=0
     fi
