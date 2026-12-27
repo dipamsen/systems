@@ -2,7 +2,7 @@
 set -u
 
 cd "$(dirname "$0")" || exit 1
-
+mkdir -p build
 cc -std=c17 -Wall -Wextra -Werror -g say.c -o build/say || exit 1
 
 out=$(mktemp) || exit 1
@@ -18,8 +18,10 @@ run_test() {
 
     local ok=1
 
-    if ! ./build/say "$@" >"$out" 2>"$err"; then # pattern: if ! cmd then error
-        printf 'FAIL [%s]: non-zero exit status (%d)\n' "$name" "$?"
+    ./build/say "$@" >"$out" 2>"$err"
+    local status=$?
+    if [[ status -ne 0 ]]; then # pattern: if ! cmd then error
+        printf 'FAIL [%s]: non-zero exit status (%d)\n' "$name" "$status"
         ok=0
     fi
 
