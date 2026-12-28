@@ -30,11 +30,7 @@ hello world
 
 **Scope:** One C file. Leave options and escape sequences out.
 
-**Sources:**
-1. **Compilation & linking** — *Beej's Guide to C* §§2.3–2.5 · *CS:APP* §1.2
-2. **`argc` and `argv`** — *Beej's Guide to C* §18.1 · *TLPI* §6.6
-3. **Null-terminated C strings** — *Beej's Guide to C* §§7.3–7.6 · `man 3 strlen`
-4. **Stdout & exit status** — *Beej's Guide to C* §18.2 · *TLPI* §25.1 · `man 3 printf`
+**Sources:** *Beej's Guide to C* §§2.3–2.5, 7.3–7.6, 18.1–18.2 · *CS:APP* §1.2 · *TLPI* §§6.6, 25.1 · `man 3 strlen` · `man 3 printf`
 
 ---
 
@@ -61,10 +57,7 @@ hello world
 
 **Scope:** One script or `Makefile` target. Keep fixtures and the test in version control; leave binaries out.
 
-**Sources:**
-1. **Git commits, diffs & regression tests** — *Pro Git* §2.2 · `man 1 diff` · `man 1 cmp`
-2. **Compiler, linker & runtime errors** — *CS:APP* §§1.2, 3.7.1 · *GDB* manual
-3. **Shell tooling** — `man 1 mktemp` · `man bash` (`REDIRECTION`, `trap`)
+**Sources:** *Pro Git* §2.2 · *CS:APP* §§1.2, 3.7.1 · *GDB* manual · `man 1 diff` · `man 1 cmp` · `man 1 mktemp` · `man bash` (`REDIRECTION`, `trap`)
 
 ---
 
@@ -89,11 +82,7 @@ blue
 
 **Scope:** One byte at a time using `getchar` and `putchar`. Leave filenames and dynamic arrays for later.
 
-**Sources:**
-1. **Standard streams & redirection** — *CS:APP* §10.10 · `man 3 stdin`
-2. **`getchar` & `EOF`** — *K&R* §1.5.1 · *Beej's Guide to C* §§9.2–9.3 · `man 3 getchar`
-3. **`putchar` & stream errors** — *Beej's Guide to C* §§9.3, 9.5 · `man 3 putchar` · `man 3 ferror`
-4. **Buffering & flushing** — *TLPI* §13.2 · `man 3 fflush` · `man 3 setbuf`
+**Sources:** *CS:APP* §10.10 · *K&R* §1.5.1 · *Beej's Guide to C* §§9.2–9.3, 9.5 · *TLPI* §13.2 · `man 3 stdin` · `man 3 getchar` · `man 3 putchar` · `man 3 ferror` · `man 3 fflush` · `man 3 setbuf`
 
 ---
 
@@ -123,12 +112,7 @@ $ printf 'one' | ./build/count
 
 **Scope:** Keep just counters and a two-state machine (`inside` / `outside` a word).
 
-**Sources:**
-1. **ASCII & byte counts** — *CS:APP* §2.1.4 · `man 7 ascii`
-2. **Whitespace & locale** — `man 3 isspace`
-3. **Two-state word machine** — *K&R* §§1.5.3–1.5.4 · `man 1 wc`
-4. **Integer width & overflow** — *CS:APP* §§2.2.1, 2.3.1 · `<stdint.h>` · `<inttypes.h>`
-5. **UTF-8 bytes vs code points** — *Beej's Guide to C* Ch. 27 · RFC 3629
+**Sources:** *CS:APP* §§2.1.4, 2.2.1, 2.3.1 · *K&R* §§1.5.3–1.5.4 · *Beej's Guide to C* Ch. 27 · `man 7 ascii` · `man 3 isspace` · `man 1 wc` · `<stdint.h>` · `<inttypes.h>` · RFC 3629
 
 ---
 
@@ -154,11 +138,7 @@ $ printf 'A\n' | ./build/showbytes
 
 **Scope:** Print up to 16 bytes per row in the order read. *(Optional check: inspect the raw bytes of IEEE 754 `float` `1.0f`, `0.0f`, and `-0.0f`.)*
 
-**Sources:**
-1. **Binary & hex notation** — *CS:APP* §2.1.1 · `man 3 printf`
-2. **Unsigned bytes & bit masks** — *CS:APP* §§2.1.7, 2.1.9 · *Beej's Guide to C* (bitwise operations)
-3. **Offsets & endianness** — *CS:APP* §2.1.3 · `man 3 endian`
-4. **Integer promotions & conversions** — *Beej's Guide to C* §§15.4.1–15.4.2
+**Sources:** *CS:APP* §§2.1.1, 2.1.3, 2.1.7, 2.1.9 · *Beej's Guide to C* §§15.4.1–15.4.2 (and bitwise ops) · `man 3 printf` · `man 3 endian`
 
 ---
 
@@ -188,10 +168,7 @@ blue
 
 **Scope:** Fixed-size buffer with `fgets`, reading from the named file path.
 
-**Sources:**
-1. **Pointers & null checks** — *Beej's Guide to C* §§5.1–5.5
-2. **File streams & lifetime** — *Beej's Guide to C* §§9.1–9.3, 9.6 · `man 3 fopen` · `man 3 fgets`
-3. **Numeric parsing & `errno`** — *TLPI* §3.4 · `man 3 strtol` · `man 3 errno`
+**Sources:** *Beej's Guide to C* §§5.1–5.5, 9.1–9.3, 9.6 · *TLPI* §3.4 · `man 3 fopen` · `man 3 fgets` · `man 3 strtol` · `man 3 errno`
 
 ---
 
@@ -218,11 +195,7 @@ identical
 
 **Bonus:** Run `strace ./build/copyfile source.txt backup.txt` to inspect the exact syscalls your program makes.
 
-**Sources:**
-1. **Syscalls vs library calls** — *TLPI* §§3.1–3.4 · `man 2 syscalls`
-2. **File descriptors & `open`** — *TLPI* §§4.1–4.3 · `man 2 open`
-3. **Short reads & partial writes** — *TLPI* §§4.4–4.5 · *CS:APP* §10.5.1 · `man 2 read` · `man 2 write`
-4. **`errno` & descriptor cleanup** — *TLPI* §§3.4, 4.6 · `man 2 close` · `man 3 errno`
+**Sources:** *TLPI* §§3.1–3.4, 4.1–4.6 · *CS:APP* §10.5.1 · `man 2 syscalls` · `man 2 open` · `man 2 read` · `man 2 write` · `man 2 close` · `man 3 errno`
 
 ---
 
@@ -253,14 +226,13 @@ green
 
 **Scope:** Plain literal text, case-sensitive matching.
 
-**Sources:**
-1. **Dynamic allocation & lifetime** — *Beej's Guide to C* §§5.4, 12.1–12.2, 12.5.1 · `man 3 malloc`
-2. **`getline` & line lengths** — *Beej's Guide to C* §9.3.1 · `man 3 getline`
-3. **Substring search** — *Beej's Guide to C* §7.6 · `man 3 strstr`
+**Sources:** *Beej's Guide to C* §§5.4, 7.6, 9.3.1, 12.1–12.2, 12.5.1 · `man 3 malloc` · `man 3 getline` · `man 3 strstr`
 
 ---
 
 ## Final Project · Combine seven Unix commands with a function pointer table
+
+**Work in:** `utils/` (keep Ex 1–8 standalone and runnable; copy/adapt them into `utils/` for the combined build)
 
 **Goal:** Build a single `build/utils` binary that dispatches to all 7 commands (`echo`, `cat`, `wc`, `hexdump`, `head`, `cp`, `grep`) via a **function pointer table**, using separate `.c`/`.h` files and a **`Makefile`**.
 
@@ -275,7 +247,7 @@ blue
 
 **Requirements:**
 1. First word after `utils` selects the command; the remaining words are passed as that command's `(argc, argv)`.
-2. Define one shared handler type in a header with an include guard, alongside each command's entry function.
+2. Define one shared handler type (`int (*handler)(int argc, char **argv)`) in a header with an include guard, alongside each command's entry function.
 3. Store the command table as read-only and file-private, and dispatch through the function pointer.
 4. Keep file-local helpers private to their translation unit (internal linkage).
 5. Unknown command (or missing command) prints available commands to `stderr` and exits non-zero.
@@ -284,7 +256,4 @@ blue
 
 **Linkage check to try:** Inspect your `.o` files with `nm` to see internal vs external symbols. *(Optional: expose a single read-only command count defined in one `.c` file and declared in the shared header to compare symbols across objects with `nm`.)*
 
-**Sources:**
-1. **Separate compilation, linkage & symbols** — *CS:APP* §§7.1–7.6.1 · `man 1 nm`
-2. **Qualifiers, linkage & header guards** — *Beej's Guide to C* §§16.2.2–16.2.3, 19.3.2
-3. **Makefiles & incremental builds** — *GNU Make* §§1.1–1.5, 2.7
+**Sources:** *CS:APP* §§7.1–7.6.1 · *Beej's Guide to C* §§16.2.2–16.2.3, 19.3.2 · *GNU Make* §§1.1–1.5, 2.7 · `man 1 nm`

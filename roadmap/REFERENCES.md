@@ -10,6 +10,7 @@ Key for the abbreviated book and manual references used across `roadmap/`.
 | **Beej's Guide to C** | [*Beej's Guide to C Programming*](https://beej.us/guide/bgc/) | Brian "Beej" Hall · online | Free online |
 | **OSTEP** | [*Operating Systems: Three Easy Pieces*](https://pages.cs.wisc.edu/~remzi/OSTEP/) | Remzi & Andrea Arpaci-Dusseau · v1.10 | Free chapters |
 | **DDIA** | *Designing Data-Intensive Applications* | Martin Kleppmann · 1st ed., 2017 | Print / ebook |
+| **ODS** | [*Open Data Structures*](https://opendatastructures.org/) | Pat Morin · online edition | Free online |
 | **GNU Make** | *Managing Projects with GNU Make* | Robert Mecklenburg · 3rd ed. | Print / ebook |
 | **Pro Git** | [*Pro Git*](https://git-scm.com/book/en/v2) | Scott Chacon & Ben Straub · 2nd ed. | Free online |
 | **GDB** | [*Debugging with GDB*](https://sourceware.org/gdb/current/onlinedocs/gdb.html/) | GNU Project · online manual | Free manual |

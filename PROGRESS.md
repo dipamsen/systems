@@ -32,9 +32,9 @@ Directory: `solutions/foundation/01-unix-utils/`
 - [x] Ex 6 · Implement `head` with buffered file input
 - [x] Ex 7 · Implement `cp` with POSIX file descriptors
 - [x] Ex 8 · Implement literal substring matching for `grep`
-- [ ] **Final project · Combine seven Unix commands with a function pointer table**
+- [x] **Final project · Combine seven Unix commands with a function pointer table**
 
-### 1.2 C library for byte buffers and text parsing
+### 1.2 [C library for byte buffers and text parsing](roadmap/foundation/02-byte-buffers.md)
 Directory: `solutions/foundation/02-byte-buffers/`
 
 - [ ] Ex 1 · Implement a resizable byte array in C
