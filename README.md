@@ -1,14 +1,14 @@
 # systems
 
-A systems roadmap covering Unix, OS & kernels, networking, distributed systems, performance, computer architecture, languages/runtimes, and databases.
+A systems roadmap covering Unix, OS & kernels, networking, distributed systems, performance, computer architecture, languages/runtimes, and databases (in C/C++).
 
-Heavily based on the [Open Systems Engineering Roadmap (OSER)](https://github.com/sampsn/oser/). See [PROGRESS.md](PROGRESS.md) for the full numbered checklist.
+Based on the [Open Systems Engineering Roadmap (OSER)](https://github.com/sampsn/oser/). See [PROGRESS.md](PROGRESS.md) for the full numbered checklist.
 
 ## Layout
 
-- `roadmap/`: standalone, Linux-specific exercise briefs (requirements, edge cases, build notes, and references)
+- `roadmap/`: standalone exercise briefs (requirements, edge cases, build notes, and references)
 - `PROGRESS.md`: track-by-track checklist linking to each project brief
-- `solutions/`: implementations
+- `solutions/`: my implementations
 
 ## Follow Along
 

@@ -26,7 +26,7 @@ int main(int argc, char **argv) {
     }
 
     while (1) {
-        ssize_t sz = read(src, buf, sizeof(buf));
+        ssize_t sz = access(src, buf, sizeof(buf));
         if (sz == -1) {
             close(src);
             close(dest);

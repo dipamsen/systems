@@ -37,10 +37,10 @@ Directory: `solutions/foundation/01-unix-utils/`
 ### 1.2 [C library for byte buffers and text parsing](roadmap/foundation/02-byte-buffers.md)
 Directory: `solutions/foundation/02-byte-buffers/`
 
-- [ ] Ex 1 · Implement a resizable byte array in C
-- [ ] Ex 2 · Read arbitrary-length lines with a growable buffer
-- [ ] Ex 3 · Split delimited text into zero-copy field views
-- [ ] Ex 4 · Find the most delimiters in a fixed-size sliding window
+- [x] Ex 1 · Implement a resizable byte array in C
+- [x] Ex 2 · Read arbitrary-length lines with a growable buffer
+- [x] Ex 3 · Split delimited text into zero-copy field views
+- [x] Ex 4 · Find the most delimiters in a fixed-size sliding window
 - [ ] **Final project · Package `libbytes` and link a text-processing client**
 - *Optional:*
   - [ ] Ex 5 · Load a shared library at runtime with `dlopen` *(optional)*
