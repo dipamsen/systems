@@ -1,32 +1,41 @@
-# OSER Systems Engineering Progress
+# Roadmap Progress
 
-Tracking the [Open Systems Engineering Roadmap](https://oser.cc/systems-engineering-roadmap.md).
 
-- **Languages:** C17 / C++20 (default flags: `-std=c17 -Wall -Wextra -Werror -g -O0`, plus `-fsanitize=address,undefined` for debugging)
+Start with **Foundation** in order, then take any specialization track. See [roadmap/REFERENCES.md](roadmap/REFERENCES.md) for book abbreviations.
 
-## Overall totals (Linux scope)
-- **Total:** 157 exercises + 36 final projects = 193 items
-- **Completed:** 4 / 193 core items
+## Summary
+
+| Track | Focus | Projects | Core items | Optional |
+| --- | --- | --- | --- | --- |
+| [1. Foundation](#1-foundation) | C, data structures, processes, memory, IPC, C++, concurrency, TCP | 10 | 64 | 10 |
+| [2. OS and Kernels](#2-os-and-kernels) | Scheduling, xv6, buddy/slab allocators, disk FS, Linux drivers & patches | 7 *(+1 opt)* | 33 | 6 |
+| [3. Networking](#3-networking) | Reliable UDP, packet/flow analyzer, event-driven HTTP/1.1, Linux monitor | 4 | 24 | 4 |
+| [4. Distributed Systems](#4-distributed-systems) | Journaled KV, primary-backup, Raft, sharding, deterministic fault sim | 5 | 22 | 0 |
+| [5. Systems Performance](#5-systems-performance) | Scheduling, SIMD word counting, Linux perf/TCP/scheduler monitoring | 1 *(+2 shared)* | 5 | 0 |
+| [6. Computer Architecture](#6-computer-architecture) | 16-bit CPU sim, assembler & static linker, pipelined CPU sim | 3 | 15 | 0 |
+| [7. Languages and Runtimes](#7-languages-and-runtimes) | Expression interpreter, bytecode compiler & VM, tracing GC | 3 | 15 | 0 |
+| [8. Database Systems](#8-database-systems) | Page-based B+ tree, relational query engine, txn scheduler & deadlock detection | 3 | 15 | 0 |
+| **Total** | | **36** *(+1 opt)* | **193** | **20** |
 
 ---
 
 ## 1. Foundation
 
-### 1.1 Unix command-line utilities in C
-Directory: `foundation/01-unix-utils/`
+### 1.1 [Unix command-line utilities in C](roadmap/foundation/01-unix-utils.md)
+Directory: `solutions/foundation/01-unix-utils/`
 
 - [x] Ex 1 · Implement `echo` using `argc` and `argv` in C
 - [x] Ex 2 · Write regression tests and debug the `say` command
 - [x] Ex 3 · Implement `cat` with standard input and output
 - [x] Ex 4 · Implement `wc` with a word-counting state machine
-- [ ] Ex 5 · Implement `hexdump` with hexadecimal byte formatting
-- [ ] Ex 6 · Implement `head` with buffered file input
-- [ ] Ex 7 · Implement `cp` with POSIX file descriptors
-- [ ] Ex 8 · Implement literal substring matching for `grep`
+- [x] Ex 5 · Implement `hexdump` with hexadecimal byte formatting
+- [x] Ex 6 · Implement `head` with buffered file input
+- [x] Ex 7 · Implement `cp` with POSIX file descriptors
+- [x] Ex 8 · Implement literal substring matching for `grep`
 - [ ] **Final project · Combine seven Unix commands with a function pointer table**
 
 ### 1.2 C library for byte buffers and text parsing
-Directory: `foundation/02-byte-buffers/`
+Directory: `solutions/foundation/02-byte-buffers/`
 
 - [ ] Ex 1 · Implement a resizable byte array in C
 - [ ] Ex 2 · Read arbitrary-length lines with a growable buffer
@@ -37,7 +46,7 @@ Directory: `foundation/02-byte-buffers/`
   - [ ] Ex 5 · Load a shared library at runtime with `dlopen` *(optional)*
 
 ### 1.3 Least recently used (LRU) cache in C
-Directory: `foundation/03-lru-cache/`
+Directory: `solutions/foundation/03-lru-cache/`
 
 - [ ] Ex 1 · Reorder a playlist with an intrusive linked list
 - [ ] Ex 2 · Count word frequencies with a hash table
@@ -46,7 +55,7 @@ Directory: `foundation/03-lru-cache/`
 - [ ] **Final project · Combine a hash table and a recency list for LRU eviction**
 
 ### 1.4 Unix shell with pipelines and job control
-Directory: `foundation/04-unix-shell/`
+Directory: `solutions/foundation/04-unix-shell/`
 
 - [ ] Ex 1 · Launch and wait for a child process with `fork` and `exec`
 - [ ] Ex 2 · Redirect file descriptors with `dup2`
@@ -61,7 +70,7 @@ Directory: `foundation/04-unix-shell/`
   - [ ] Ex 9 · Build a shell syntax tree from postfix tokens *(optional)*
 
 ### 1.5 Memory allocator library in C
-Directory: `foundation/05-memory-allocator/`
+Directory: `solutions/foundation/05-memory-allocator/`
 
 - [ ] Ex 1 · Implement aligned allocation and deallocation
 - [ ] Ex 2 · Implement a bump allocator with arena reset
@@ -71,7 +80,7 @@ Directory: `foundation/05-memory-allocator/`
 - [ ] **Final project · Build a word index with arena, pool and free-list allocators**
 
 ### 1.6 Virtual memory and page replacement simulator
-Directory: `foundation/06-virtual-memory/`
+Directory: `solutions/foundation/06-virtual-memory/`
 
 - [ ] Ex 1 · Trace CPU loads and memory access patterns
 - [ ] Ex 2 · Implement two-level page table translation
@@ -84,7 +93,7 @@ Directory: `foundation/06-virtual-memory/`
   - [ ] Ex 7 · Index virtual memory regions with a red-black tree *(optional)*
 
 ### 1.7 Local publish-subscribe message broker
-Directory: `foundation/07-pubsub-broker/`
+Directory: `solutions/foundation/07-pubsub-broker/`
 
 - [ ] Ex 1 · Control a worker process with POSIX signals
 - [ ] Ex 2 · Exchange a record through POSIX shared memory
@@ -93,7 +102,7 @@ Directory: `foundation/07-pubsub-broker/`
 - [ ] **Final project · Route local messages by topic and handle slow subscribers**
 
 ### 1.8 C++ resource management and binary record library
-Directory: `foundation/08-binary-records/`
+Directory: `solutions/foundation/08-binary-records/`
 
 - [ ] Ex 1 · Manage a file descriptor with a C++ RAII wrapper
 - [ ] Ex 2 · Transfer byte buffer ownership with C++ move semantics
@@ -106,7 +115,7 @@ Directory: `foundation/08-binary-records/`
   - [ ] Ex 7 · Compare C++ templates and `std::function` for record visitors *(optional)*
 
 ### 1.9 Parallel file search engine in C++
-Directory: `foundation/09-parallel-search/`
+Directory: `solutions/foundation/09-parallel-search/`
 
 - [ ] Ex 1 · Reverse input lines with `std::string` and `std::vector`
 - [ ] Ex 2 · Search a text file with C++ streams and predicates
@@ -121,7 +130,7 @@ Directory: `foundation/09-parallel-search/`
   - [ ] Ex 9 · Compare mutex and lock-free multi-producer queues *(optional)*
 
 ### 1.10 Multi-client TCP echo server with message framing
-Directory: `foundation/10-tcp-echo-server/`
+Directory: `solutions/foundation/10-tcp-echo-server/`
 
 - [ ] Ex 1 · Connect a TCP client and server over loopback
 - [ ] Ex 2 · Implement a single-client TCP echo server
@@ -134,7 +143,7 @@ Directory: `foundation/10-tcp-echo-server/`
 ## 2. OS and Kernels
 
 ### 2.1 CPU scheduling policy simulator
-Directory: `os-and-kernels/01-cpu-scheduler/`
+Directory: `solutions/os-and-kernels/01-cpu-scheduler/`
 
 - [ ] Ex 1 · Simulate first-come, first-served and round-robin scheduling
 - [ ] Ex 2 · Simulate multilevel feedback queue scheduling
@@ -143,7 +152,7 @@ Directory: `os-and-kernels/01-cpu-scheduler/`
 - [ ] **Final project · Compare round-robin and feedback queue scheduling on task traces**
 
 ### 2.2 Process monitoring and scheduling in xv6
-Directory: `os-and-kernels/02-xv6-monitor/`
+Directory: `solutions/os-and-kernels/02-xv6-monitor/`
 
 - [ ] Ex 1 · Trace xv6 boot and shell startup in QEMU
 - [ ] Ex 2 · Add a per-process system call counter to xv6
@@ -155,7 +164,7 @@ Directory: `os-and-kernels/02-xv6-monitor/`
   - [ ] Ex 6 · Inspect Linux namespaces and cgroup resource limits *(optional)*
 
 ### 2.3 Buddy and slab allocator simulator
-Directory: `os-and-kernels/03-buddy-slab-allocator/`
+Directory: `solutions/os-and-kernels/03-buddy-slab-allocator/`
 
 - [ ] Ex 1 · Track physical page allocation with a bitmap
 - [ ] Ex 2 · Implement buddy allocation for contiguous pages
@@ -163,7 +172,7 @@ Directory: `os-and-kernels/03-buddy-slab-allocator/`
 - [ ] **Final project · Combine buddy page allocation with slab object caches**
 
 ### 2.4 Block-based filesystem in a disk image
-Directory: `os-and-kernels/04-disk-filesystem/`
+Directory: `solutions/os-and-kernels/04-disk-filesystem/`
 
 - [ ] Ex 1 · Identify hard links by walking a directory tree
 - [ ] Ex 2 · Compare buffered file copying with memory-mapped copying
@@ -172,7 +181,7 @@ Directory: `os-and-kernels/04-disk-filesystem/`
 - [ ] **Final project · Implement file storage and hard links in a disk image**
 
 ### 2.5 Linux character device for system status snapshots
-Directory: `os-and-kernels/05-linux-status-dev/`
+Directory: `solutions/os-and-kernels/05-linux-status-dev/`
 
 - [ ] Ex 1 · Build, load and unload a Linux kernel module
 - [ ] Ex 2 · Manage dynamically allocated records in a Linux kernel list
@@ -180,7 +189,7 @@ Directory: `os-and-kernels/05-linux-status-dev/`
 - [ ] **Final project · Expose per-open status snapshots through a Linux device**
 
 ### 2.6 Linux character driver with a shared byte queue
-Directory: `os-and-kernels/06-linux-queue-driver/`
+Directory: `solutions/os-and-kernels/06-linux-queue-driver/`
 
 - [ ] Ex 1 · Implement device reads and writes for a single message
 - [ ] Ex 2 · Implement blocking reads and polling with kernel wait queues
@@ -188,7 +197,7 @@ Directory: `os-and-kernels/06-linux-queue-driver/`
 - [ ] **Final project · Integrate blocking I/O, polling and a kernel byte queue**
 
 ### 2.7 Linux kernel patch for per-CPU statistics
-Directory: `os-and-kernels/07-linux-percpu-patch/`
+Directory: `solutions/os-and-kernels/07-linux-percpu-patch/`
 
 - [ ] Ex 1 · Build and boot an ARM64 Linux kernel in QEMU
 - [ ] Ex 2 · Read Linux CPU time counters from procfs
@@ -198,10 +207,8 @@ Directory: `os-and-kernels/07-linux-percpu-patch/`
 - *Optional:*
   - [ ] Ex 5 · Trace ARM64 exceptions and interrupts in QEMU *(optional)*
 
-### macOS virtual memory monitor *(skipped — macOS only)*
-
 ### 2.8 Linux kernel regression and rollback testing *(optional project)*
-Directory: `os-and-kernels/08-linux-regression/`
+Directory: `solutions/os-and-kernels/08-linux-regression/`
 
 - [ ] Final project · Compare Linux kernel releases under a network service workload *(optional)*
 - *Optional:*
@@ -212,7 +219,7 @@ Directory: `os-and-kernels/08-linux-regression/`
 ## 3. Networking
 
 ### 3.1 Reliable file transfer over UDP
-Directory: `networking/01-reliable-udp/`
+Directory: `solutions/networking/01-reliable-udp/`
 
 - [ ] Ex 1 · Implement a UDP datagram echo service
 - [ ] Ex 2 · Encode DNS address queries and parse UDP replies
@@ -222,7 +229,7 @@ Directory: `networking/01-reliable-udp/`
 - [ ] **Final project · Transfer files over UDP with a sliding window and retransmissions**
 
 ### 3.2 Offline packet capture and flow analyzer
-Directory: `networking/02-packet-analyzer/`
+Directory: `solutions/networking/02-packet-analyzer/`
 
 - [ ] Ex 1 · Decode Ethernet and ARP records from a packet capture
 - [ ] Ex 2 · Validate IPv4 headers and select routes by longest prefix
@@ -235,7 +242,7 @@ Directory: `networking/02-packet-analyzer/`
   - [ ] Ex 7 · Track host connectivity with union-find *(optional)*
 
 ### 3.3 Event-driven HTTP/1.1 file server
-Directory: `networking/03-http-server/`
+Directory: `solutions/networking/03-http-server/`
 
 - [ ] Ex 1 · Parse incremental HTTP/1.1 requests
 - [ ] Ex 2 · Generate HTTP responses for file requests
@@ -247,7 +254,7 @@ Directory: `networking/03-http-server/`
   - [ ] Ex 6 · Verify an HTTPS server certificate and hostname *(optional)*
 
 ### 3.4 Linux process, TCP and scheduler monitor
-Directory: `networking/04-linux-monitor/`
+Directory: `solutions/networking/04-linux-monitor/`
 
 - [ ] Ex 1 · Sample Linux process CPU, memory and context switches
 - [ ] Ex 2 · Measure TCP socket queues under receiver load
@@ -261,7 +268,7 @@ Directory: `networking/04-linux-monitor/`
 ## 4. Distributed Systems
 
 ### 4.1 Journaled key-value store with crash recovery
-Directory: `distributed-systems/01-journaled-kv/`
+Directory: `solutions/distributed-systems/01-journaled-kv/`
 
 - [ ] Ex 1 · Encode and append binary journal records
 - [ ] Ex 2 · Recover a journal after an interrupted write
@@ -271,7 +278,7 @@ Directory: `distributed-systems/01-journaled-kv/`
 - [ ] **Final project · Build a key-value store with journal replay and compaction**
 
 ### 4.2 Primary-backup key-value replication
-Directory: `distributed-systems/02-primary-backup/`
+Directory: `solutions/distributed-systems/02-primary-backup/`
 
 - [ ] Ex 1 · Deduplicate retried counter updates with request IDs
 - [ ] Ex 2 · Replicate a journal from a primary to a follower
@@ -279,7 +286,7 @@ Directory: `distributed-systems/02-primary-backup/`
 - [ ] **Final project · Replicate a key-value service and test ambiguous write outcomes**
 
 ### 4.3 Raft consensus for a replicated key-value store
-Directory: `distributed-systems/03-raft-kv/`
+Directory: `solutions/distributed-systems/03-raft-kv/`
 
 - [ ] Ex 1 · Simulate Raft leader elections
 - [ ] Ex 2 · Replicate and commit Raft log entries
@@ -287,7 +294,7 @@ Directory: `distributed-systems/03-raft-kv/`
 - [ ] **Final project · Implement linearizable key-value operations with Raft**
 
 ### 4.4 Sharded key-value store with range migration
-Directory: `distributed-systems/04-sharded-kv/`
+Directory: `solutions/distributed-systems/04-sharded-kv/`
 
 - [ ] Ex 1 · Assign keys to shards with consistent hashing
 - [ ] Ex 2 · Route key operations to replicated shard groups
@@ -295,7 +302,7 @@ Directory: `distributed-systems/04-sharded-kv/`
 - [ ] **Final project · Benchmark a sharded key-value store under skewed workloads**
 
 ### 4.5 Deterministic distributed systems test harness
-Directory: `distributed-systems/05-fault-sim/`
+Directory: `solutions/distributed-systems/05-fault-sim/`
 
 - [ ] Ex 1 · Replay distributed events with a virtual clock
 - [ ] Ex 2 · Inject network and node failures and compare clocks
@@ -309,7 +316,7 @@ Directory: `distributed-systems/05-fault-sim/`
 - **Shared:** *CPU scheduling policy simulator* (tracked in its primary track)
 
 ### 5.1 CPU and SIMD optimization of a word counter
-Directory: `systems-performance/01-simd-word-count/`
+Directory: `solutions/systems-performance/01-simd-word-count/`
 
 - [ ] Ex 1 · Call an ARM64 or x86-64 assembly routine from C
 - [ ] Ex 2 · Benchmark array access patterns and compiler optimizations
@@ -322,7 +329,7 @@ Directory: `systems-performance/01-simd-word-count/`
 ## 6. Computer Architecture
 
 ### 6.1 A 16-bit CPU simulator
-Directory: `computer-architecture/01-cpu-16bit/`
+Directory: `solutions/computer-architecture/01-cpu-16bit/`
 
 - [ ] Ex 1 · Build an adder one bit at a time
 - [ ] Ex 2 · Commit a register update on a clock edge
@@ -331,7 +338,7 @@ Directory: `computer-architecture/01-cpu-16bit/`
 - [ ] **Final project · Run and trace a complete machine program**
 
 ### 6.2 An assembler and static linker
-Directory: `computer-architecture/02-assembler-linker/`
+Directory: `solutions/computer-architecture/02-assembler-linker/`
 
 - [ ] Ex 1 · Translate assembly with numeric operands
 - [ ] Ex 2 · Resolve forward and backward labels
@@ -340,7 +347,7 @@ Directory: `computer-architecture/02-assembler-linker/`
 - [ ] **Final project · Link two modules and run the resulting image**
 
 ### 6.3 A pipelined CPU simulator
-Directory: `computer-architecture/03-pipelined-cpu/`
+Directory: `solutions/computer-architecture/03-pipelined-cpu/`
 
 - [ ] Ex 1 · Move independent instructions through three stages
 - [ ] Ex 2 · Forward arithmetic results into dependent operations
@@ -351,7 +358,7 @@ Directory: `computer-architecture/03-pipelined-cpu/`
 ## 7. Languages and Runtimes
 
 ### 7.1 An interpreter for a small expression language
-Directory: `languages-and-runtimes/01-interpreter/`
+Directory: `solutions/languages-and-runtimes/01-interpreter/`
 
 - [ ] Ex 1 · Scan a line into tokens and byte ranges
 - [ ] Ex 2 · Parse nested expressions into a syntax tree
@@ -360,7 +367,7 @@ Directory: `languages-and-runtimes/01-interpreter/`
 - [ ] **Final project · Run a line-oriented interpreter with diagnostics**
 
 ### 7.2 A bytecode compiler and virtual machine
-Directory: `languages-and-runtimes/02-bytecode-vm/`
+Directory: `solutions/languages-and-runtimes/02-bytecode-vm/`
 
 - [ ] Ex 1 · Run an arithmetic stack machine
 - [ ] Ex 2 · Compile arithmetic and scoped names
@@ -369,7 +376,7 @@ Directory: `languages-and-runtimes/02-bytecode-vm/`
 - [ ] **Final project · Compare the compiler and interpreter on the same inputs**
 
 ### 7.3 A tracing garbage collector
-Directory: `languages-and-runtimes/03-tracing-gc/`
+Directory: `solutions/languages-and-runtimes/03-tracing-gc/`
 
 - [ ] Ex 1 · Allocate tagged pairs in a fixed heap
 - [ ] Ex 2 · Trace all objects reachable from the roots
@@ -380,7 +387,7 @@ Directory: `languages-and-runtimes/03-tracing-gc/`
 ## 8. Database Systems
 
 ### 8.1 A page-based B+ tree index
-Directory: `database-systems/01-bplus-tree/`
+Directory: `solutions/database-systems/01-bplus-tree/`
 
 - [ ] Ex 1 · Encode and validate a leaf page
 - [ ] Ex 2 · Route point lookups through separators
@@ -389,7 +396,7 @@ Directory: `database-systems/01-bplus-tree/`
 - [ ] **Final project · Reopen and audit a searchable index image**
 
 ### 8.2 A relational query engine
-Directory: `database-systems/02-query-engine/`
+Directory: `solutions/database-systems/02-query-engine/`
 
 - [ ] Ex 1 · Pull rows through a scan and a filter
 - [ ] Ex 2 · Join rows with nested loops
@@ -398,7 +405,7 @@ Directory: `database-systems/02-query-engine/`
 - [ ] **Final project · Explain three plans for the same query**
 
 ### 8.3 A transaction scheduler and deadlock detector
-Directory: `database-systems/03-txn-scheduler/`
+Directory: `solutions/database-systems/03-txn-scheduler/`
 
 - [ ] Ex 1 · Build a conflict graph from a history
 - [ ] Ex 2 · Grant shared and exclusive locks
