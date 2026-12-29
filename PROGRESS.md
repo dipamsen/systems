@@ -1,14 +1,14 @@
 # Roadmap Progress
 
-Start with **Foundation** in order (`F-1` → `F-10`). All specialization tracks are **independent** — take them in any order. See [roadmap/REFERENCES.md](roadmap/REFERENCES.md) for book abbreviations.
+Start with **Foundation** in order (`F-1` → `F-10`). All specialization tracks are **independent**, i.e. choose any track to do. See [roadmap/REFERENCES.md](roadmap/REFERENCES.md) for book abbreviations.
 
-## Core (Sequential)
+## Core
 
 | Track | IDs | Focus | Projects | Core items | Optional |
 | --- | --- | --- | --- | --- | --- |
 | [Foundation](#foundation) | `F-1`–`F-10` | C, data structures, processes, memory, IPC, C++, concurrency, TCP | 10 | 64 | 10 |
 
-## Specializations (Independent — any order)
+## Specializations
 
 | Track | IDs | Focus | Projects | Core items | Optional |
 | --- | --- | --- | --- | --- | --- |
