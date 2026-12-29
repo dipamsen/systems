@@ -46,11 +46,10 @@ Directory: `solutions/foundation/02-byte-buffers/`
 - [x] Ex 2 · Read arbitrary-length lines with a growable buffer
 - [x] Ex 3 · Split delimited text into zero-copy field views
 - [x] Ex 4 · Find the most delimiters in a fixed-size sliding window
-- [ ] **Final project · Package `libbytes` and link a text-processing client**
-- *Optional:*
-  - [ ] Ex 5 · Load a shared library at runtime with `dlopen` *(optional)*
+- [ ] Ex 5 · Load a shared library at runtime with `dlopen` *(optional)*
+- [x] **Final project · Package `libbytes` and link a text-processing client**
 
-### F-3 · Least recently used (LRU) cache in C
+### F-3 · [Least recently used (LRU) cache in C](roadmap/foundation/03-lru-cache.md)
 Directory: `solutions/foundation/03-lru-cache/`
 
 - [ ] Ex 1 · Reorder a playlist with an intrusive linked list
@@ -68,11 +67,10 @@ Directory: `solutions/foundation/04-unix-shell/`
 - [ ] Ex 4 · Parse shell commands, pipelines and redirections
 - [ ] Ex 5 · Implement shell built-ins for directories and environment variables
 - [ ] Ex 6 · Inspect ELF loading and process memory maps on Linux
+- [ ] Ex 7 · Implement foreground and background job control *(optional)*
+- [ ] Ex 8 · Trace directory enumeration and path lookup in `ls` *(optional)*
+- [ ] Ex 9 · Build a shell syntax tree from postfix tokens *(optional)*
 - [ ] **Final project · Combine shell built-ins, redirection and pipelines in `msh`**
-- *Optional:*
-  - [ ] Ex 7 · Implement foreground and background job control *(optional)*
-  - [ ] Ex 8 · Trace directory enumeration and path lookup in `ls` *(optional)*
-  - [ ] Ex 9 · Build a shell syntax tree from postfix tokens *(optional)*
 
 ### F-5 · Memory allocator library in C
 Directory: `solutions/foundation/05-memory-allocator/`
@@ -93,9 +91,8 @@ Directory: `solutions/foundation/06-virtual-memory/`
 - [ ] Ex 4 · Measure page faults and copy-on-write after `fork`
 - [ ] Ex 5 · Compare FIFO and Clock page replacement
 - [ ] Ex 6 · Implement virtual memory range lookup and updates
+- [ ] Ex 7 · Index virtual memory regions with a red-black tree *(optional)*
 - [ ] **Final project · Simulate address translation, page faults and eviction**
-- *Optional:*
-  - [ ] Ex 7 · Index virtual memory regions with a red-black tree *(optional)*
 
 ### F-7 · Local publish-subscribe message broker
 Directory: `solutions/foundation/07-pubsub-broker/`
@@ -115,9 +112,8 @@ Directory: `solutions/foundation/08-binary-records/`
 - [ ] Ex 4 · Parse length-prefixed binary records with C++ templates
 - [ ] Ex 5 · Switch between file and memory sources with virtual dispatch
 - [ ] Ex 6 · Replace a record source with strong exception safety
+- [ ] Ex 7 · Compare C++ templates and `std::function` for record visitors *(optional)*
 - [ ] **Final project · Package `librecords` and call C code from C++**
-- *Optional:*
-  - [ ] Ex 7 · Compare C++ templates and `std::function` for record visitors *(optional)*
 
 ### F-9 · Parallel file search engine in C++
 Directory: `solutions/foundation/09-parallel-search/`
@@ -127,12 +123,11 @@ Directory: `solutions/foundation/09-parallel-search/`
 - [ ] Ex 3 · Implement a fixed-capacity circular queue with C++ templates
 - [ ] Ex 4 · Compare mutexes and atomic counters across threads
 - [ ] Ex 5 · Synchronize a bounded work queue with condition variables
+- [ ] Ex 6 · Compare mutexes and reader-writer locks on a shared index *(optional)*
+- [ ] Ex 7 · Implement a single-producer, single-consumer ring with atomics *(optional)*
+- [ ] Ex 8 · Find approximate word matches with edit distance *(optional)*
+- [ ] Ex 9 · Compare mutex and lock-free multi-producer queues *(optional)*
 - [ ] **Final project · Search files in parallel with a worker pool and bounded queues**
-- *Optional:*
-  - [ ] Ex 6 · Compare mutexes and reader-writer locks on a shared index *(optional)*
-  - [ ] Ex 7 · Implement a single-producer, single-consumer ring with atomics *(optional)*
-  - [ ] Ex 8 · Find approximate word matches with edit distance *(optional)*
-  - [ ] Ex 9 · Compare mutex and lock-free multi-producer queues *(optional)*
 
 ### F-10 · Multi-client TCP echo server with message framing
 Directory: `solutions/foundation/10-tcp-echo-server/`
@@ -299,9 +294,8 @@ Directory: `solutions/networking/02-packet-analyzer/`
 - [ ] Ex 4 · Reconstruct TCP byte ranges and retransmissions
 - [ ] Ex 5 · Find reachable hosts and shortest paths with DFS and BFS
 - [ ] Ex 6 · Compute least-cost routes with Dijkstra’s algorithm
+- [ ] Ex 7 · Track host connectivity with union-find *(optional)*
 - [ ] **Final project · Reconstruct network flows and protocol timelines from packet captures**
-- *Optional:*
-  - [ ] Ex 7 · Track host connectivity with union-find *(optional)*
 
 ### NET-3 · Event-driven HTTP/1.1 file server
 Directory: `solutions/networking/03-http-server/`
@@ -311,9 +305,8 @@ Directory: `solutions/networking/03-http-server/`
 - [ ] Ex 3 · Compare level-triggered and edge-triggered `epoll`
 - [ ] Ex 4 · Schedule connection deadlines with a min-heap and `timerfd`
 - [ ] Ex 5 · Deliver worker results to an event loop with `eventfd`
+- [ ] Ex 6 · Verify an HTTPS server certificate and hostname *(optional)*
 - [ ] **Final project · Serve HTTP files with an event loop and worker threads**
-- *Optional:*
-  - [ ] Ex 6 · Verify an HTTPS server certificate and hostname *(optional)*
 
 ### NET-4 · Linux process, TCP and scheduler monitor
 Directory: `solutions/networking/04-linux-monitor/`
@@ -322,10 +315,9 @@ Directory: `solutions/networking/04-linux-monitor/`
 - [ ] Ex 2 · Measure TCP socket queues under receiver load
 - [ ] Ex 3 · Trace scheduler wakeups and build a latency histogram
 - [ ] Ex 4 · Compare insertion sort, merge sort and quicksort on scheduler traces
+- [ ] Ex 5 · Simulate network receive interrupts and NAPI polling *(optional)*
+- [ ] Ex 6 · Trace Linux network interrupts, softirqs and NAPI *(optional)*
 - [ ] **Final project · Correlate process samples, TCP queues and scheduler latency**
-- *Optional:*
-  - [ ] Ex 5 · Simulate network receive interrupts and NAPI polling *(optional)*
-  - [ ] Ex 6 · Trace Linux network interrupts, softirqs and NAPI *(optional)*
 
 ## OS and Kernels
 
@@ -346,9 +338,8 @@ Directory: `solutions/os-and-kernels/02-xv6-monitor/`
 - [ ] Ex 3 · Map a read-only process ID page into xv6 user space
 - [ ] Ex 4 · Implement weighted CPU scheduling in xv6
 - [ ] Ex 5 · Trace pipe blocking and wakeups in xv6
+- [ ] Ex 6 · Inspect Linux namespaces and cgroup resource limits *(optional)*
 - [ ] **Final project · Monitor process dispatches and sleeps under two xv6 schedulers**
-- *Optional:*
-  - [ ] Ex 6 · Inspect Linux namespaces and cgroup resource limits *(optional)*
 
 ### OS-3 · Buddy and slab allocator simulator
 Directory: `solutions/os-and-kernels/03-buddy-slab-allocator/`
@@ -390,18 +381,16 @@ Directory: `solutions/os-and-kernels/07-linux-percpu-patch/`
 - [ ] Ex 2 · Read Linux CPU time counters from procfs
 - [ ] Ex 3 · Generate a procfs report with `seq_file`
 - [ ] Ex 4 · Compute a rebuild order from a dependency graph
+- [ ] Ex 5 · Trace ARM64 exceptions and interrupts in QEMU *(optional)*
 - [ ] **Final project · Add a per-CPU procfs report to Linux and prepare a patch series**
-- *Optional:*
-  - [ ] Ex 5 · Trace ARM64 exceptions and interrupts in QEMU *(optional)*
 
 ### OS-8 · Linux kernel regression and rollback testing *(optional project)*
 Directory: `solutions/os-and-kernels/08-linux-regression/`
 
+- [ ] Ex 1 · Automate Linux guest boot and kernel version checks *(optional)*
+- [ ] Ex 2 · Generate a repeatable TCP service workload *(optional)*
+- [ ] Ex 3 · Rehearse a Linux kernel rollback and verify service recovery *(optional)*
 - [ ] Final project · Compare Linux kernel releases under a network service workload *(optional)*
-- *Optional:*
-  - [ ] Ex 1 · Automate Linux guest boot and kernel version checks *(optional)*
-  - [ ] Ex 2 · Generate a repeatable TCP service workload *(optional)*
-  - [ ] Ex 3 · Rehearse a Linux kernel rollback and verify service recovery *(optional)*
 
 ## Systems Performance
 

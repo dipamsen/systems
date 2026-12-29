@@ -126,6 +126,32 @@ $ printf 'a,,b,c\n' | ./build/span 3 ,
 
 ---
 
+## Ex 5 · Load a shared library at runtime with `dlopen` *(optional)*
+
+**Create:** `dltest.c` (plus a shared-library build of your field splitter)
+
+**Goal:** Package your field splitter behind a narrow function accepting a borrowed byte range, then build three separate clients against it:
+1. A **static** client (linked against `.a`)
+2. A **shared-library** client (linked dynamically against `.so`)
+3. A **runtime-loading** client that loads your `.so` explicitly by path at runtime (`dlopen` / `dlsym` / `dlclose`)
+
+Inspect dynamic dependencies, exported symbol tables, and relocation entries for a call (`readelf` / `nm` / `ldd`).
+
+**Expected behavior:**
+- All three clients produce identical results (including on empty fields).
+- In a temporary copy, rename the `.so` file: the static client still runs, while the explicit loader cleanly reports a missing file and handles an unknown symbol without calling it.
+
+**Requirements & edge cases to think about:**
+- Export the splitter symbol while keeping internal helpers hidden from dynamic exports.
+- Clear and check `dlerror()` properly around `dlsym()` (distinguish lookup failure from a valid null-valued symbol).
+- Match the function pointer type exactly across the `dlsym` boundary, keep the library handle open while the pointer is in use, and release all library-owned objects before unloading.
+
+**Scope:** Trusted local library; inspect only the relocation mechanism your compiler emitted (PLT/GOT).
+
+**Sources:** *CS:APP* §§7.10–7.12 · `man 8 ld.so` · `man 3 dlopen` · `man 3 dlsym` · `man 1 readelf` · `man 1 nm`
+
+---
+
 ## Final Project · Package `libbytes` and link a text-processing client
 
 **Work in:** `libbytes/` (keep Ex 1–4 standalone and runnable; package the library and clients in `libbytes/`)

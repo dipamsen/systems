@@ -34,7 +34,7 @@ int main(int argc, char **argv) {
         if (buf.len < (size_t) k) continue;
         size_t off = 0;
         size_t cnt = 0;
-        for (size_t i = 0; i < k; i++) {
+        for (size_t i = 0; i < (size_t) k; i++) {
             if (read_buffer(buf, i) == delim) cnt++;
         }
         size_t best_off = off;

@@ -10,10 +10,10 @@ struct bytearray {
     size_t cap;
 };
 
-struct bytearray init();
-int append(struct bytearray *a, unsigned char c);
-unsigned char read_array(struct bytearray a, ssize_t pos);
-void destroy(struct bytearray *a);
-int nextline(FILE *file, struct bytearray *buf);
+struct bytearray create_buffer(void);
+int append_buffer(struct bytearray *a, unsigned char c);
+unsigned char read_buffer(struct bytearray a, ssize_t pos);
+void destroy_buffer(struct bytearray *a);
+int readline_to_buffer(FILE *file, struct bytearray *buf);
 
 #endif // BYTEARRAY_H

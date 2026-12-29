@@ -12,6 +12,7 @@ Key for the abbreviated book and manual references used across `roadmap/`.
 | **DDIA** | *Designing Data-Intensive Applications* | Martin Kleppmann · 1st ed., 2017 | Print / ebook |
 | **ODS** | [*Open Data Structures*](https://opendatastructures.org/) | Pat Morin · online edition | Free online |
 | **CII** | *C Interfaces and Implementations* | David R. Hanson · 1996 | Print / ebook |
+| **LKD** | *Linux Kernel Development* | Robert Love · 3rd ed. | Print / ebook |
 | **GNU Make** | *Managing Projects with GNU Make* | Robert Mecklenburg · 3rd ed. | Print / ebook |
 | **Pro Git** | [*Pro Git*](https://git-scm.com/book/en/v2) | Scott Chacon & Ben Straub · 2nd ed. | Free online |
 | **GDB** | [*Debugging with GDB*](https://sourceware.org/gdb/current/onlinedocs/gdb.html/) | GNU Project · online manual | Free manual |
