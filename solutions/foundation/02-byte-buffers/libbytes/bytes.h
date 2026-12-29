@@ -3,17 +3,17 @@
 
 #include <stdio.h>
 
-struct buffer;
+struct array;
 
 struct view {
     const unsigned char *buf;
     size_t len;
 };
 
-struct buffer create_buffer(void);
-int append_buffer(struct buffer *a, unsigned char c);
-unsigned char read_buffer(struct buffer a, ssize_t pos);
-void destroy_buffer(struct buffer *a);
-int readline_to_buffer(FILE *file, struct buffer *buf);
+struct array create_buffer(void);
+int append_buffer(struct array *a, unsigned char c);
+unsigned char read_buffer(struct array a, ssize_t pos);
+void destroy_buffer(struct array *a);
+int readline_to_buffer(FILE *file, struct array *buf);
 
 #endif // BYTES_H
