@@ -1,4 +1,4 @@
-# 1.2 · C Library for Byte Buffers and Text Parsing
+# F-2 · C Library for Byte Buffers and Text Parsing
 
 Build a reusable C library for storing bytes, reading arbitrary-length lines, and splitting delimited text into zero-copy field views, then package it as a static library (`libbytes`) linked into a field-extraction CLI tool.
 

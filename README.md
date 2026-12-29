@@ -2,7 +2,7 @@
 
 A systems roadmap covering Unix, OS & kernels, networking, distributed systems, performance, computer architecture, languages/runtimes, and databases (in C/C++).
 
-Based on the [Open Systems Engineering Roadmap (OSER)](https://github.com/sampsn/oser/). See [PROGRESS.md](PROGRESS.md) for the full numbered checklist.
+Based on the [Open Systems Engineering Roadmap (OSER)](https://github.com/sampsn/oser/). See [PROGRESS.md](PROGRESS.md) for the full checklist.
 
 ## Layout
 

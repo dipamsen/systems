@@ -1,4 +1,4 @@
-# 1.1 · Unix Command-Line Utilities in C
+# F-1 · Unix Command-Line Utilities in C
 
 Build seven classic Unix utilities in C and combine them into a single `utils` binary dispatched through a function pointer table.
 
