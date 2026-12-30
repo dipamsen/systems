@@ -1,11 +1,14 @@
 # F-2 · C Library for Byte Buffers and Text Parsing
 
+[← Progress](../../PROGRESS.md) · [References](../REFERENCES.md) · [Solutions](../../solutions/foundation/02-byte-buffers/)
+
 Build a reusable C library for storing bytes, reading arbitrary-length lines, and splitting delimited text into zero-copy field views, then package it as a static library (`libbytes`) linked into a field-extraction CLI tool.
 
 - **Platform:** Linux (`x86_64`), C17
-- **Default flags:** `-std=c17 -Wall -Wextra -Werror -g -O0` (add `-fsanitize=address,undefined -fno-omit-frame-pointer` for sanitizer builds)
+- **Default flags:** `-std=c17 -D_POSIX_C_SOURCE=200809L -Wall -Wextra -Werror -g -O0` (add `-fsanitize=address,undefined -fno-omit-frame-pointer` for sanitizer builds)
 - **Build dir:** `build/` (gitignored)
-- **References:** See [REFERENCES.md](../REFERENCES.md) for book abbreviations (`TLPI`, `CS:APP`, `ODS`, etc.)
+
+**Exercises:** [Ex 1 · Resizable array](#ex-1--implement-a-resizable-byte-array-in-c) · [Ex 2 · Line reader](#ex-2--read-arbitrary-length-lines-with-a-growable-buffer) · [Ex 3 · Field views](#ex-3--split-delimited-text-into-zero-copy-field-views) · [Ex 4 · Sliding window](#ex-4--find-the-most-delimiters-in-a-fixed-size-sliding-window) · [Ex 5 · `dlopen` *(opt)*](#ex-5--load-a-shared-library-at-runtime-with-dlopen-optional) · [Final Project · `libbytes`](#final-project--package-libbytes-and-link-a-text-processing-client)
 
 ---
 

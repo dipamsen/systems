@@ -1,7 +1,5 @@
 # Roadmap Progress
 
-Start with **Foundation** in order (`F-1` → `F-10`). All specialization tracks are **independent**, i.e. choose any track to do. See [roadmap/REFERENCES.md](roadmap/REFERENCES.md) for book abbreviations.
-
 ## Core
 
 | Track | IDs | Focus | Projects | Core items | Optional |
@@ -27,7 +25,7 @@ Start with **Foundation** in order (`F-1` → `F-10`). All specialization tracks
 ## Foundation
 
 ### F-1 · [Unix command-line utilities in C](roadmap/foundation/01-unix-utils.md)
-Directory: `solutions/foundation/01-unix-utils/`
+Solutions: [`solutions/foundation/01-unix-utils/`](solutions/foundation/01-unix-utils/)
 
 - [x] Ex 1 · Implement `echo` using `argc` and `argv` in C
 - [x] Ex 2 · Write regression tests and debug the `say` command
@@ -40,7 +38,7 @@ Directory: `solutions/foundation/01-unix-utils/`
 - [x] **Final project · Combine seven Unix commands with a function pointer table**
 
 ### F-2 · [C library for byte buffers and text parsing](roadmap/foundation/02-byte-buffers.md)
-Directory: `solutions/foundation/02-byte-buffers/`
+Solutions: [`solutions/foundation/02-byte-buffers/`](solutions/foundation/02-byte-buffers/)
 
 - [x] Ex 1 · Implement a resizable byte array in C
 - [x] Ex 2 · Read arbitrary-length lines with a growable buffer
@@ -50,10 +48,10 @@ Directory: `solutions/foundation/02-byte-buffers/`
 - [x] **Final project · Package `libbytes` and link a text-processing client**
 
 ### F-3 · [Least recently used (LRU) cache in C](roadmap/foundation/03-lru-cache.md)
-Directory: `solutions/foundation/03-lru-cache/`
+Solutions: [`solutions/foundation/03-lru-cache/`](solutions/foundation/03-lru-cache/)
 
-- [ ] Ex 1 · Reorder a playlist with an intrusive linked list
-- [ ] Ex 2 · Count word frequencies with a hash table
+- [x] Ex 1 · Reorder a playlist with an intrusive linked list
+- [x] Ex 2 · Count word frequencies with a hash table
 - [ ] Ex 3 · Allocate and reuse record slots with a bitmap
 - [ ] Ex 4 · Index cache entries with linear probing
 - [ ] **Final project · Combine a hash table and a recency list for LRU eviction**

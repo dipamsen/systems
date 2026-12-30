@@ -1,5 +1,7 @@
 # References
 
+[← Progress](../PROGRESS.md) · [README](../README.md)
+
 Key for the abbreviated book and manual references used across `roadmap/`.
 
 | Abbrev. | Title | Author(s) & Edition | Access |

@@ -1,11 +1,14 @@
 # F-1 · Unix Command-Line Utilities in C
 
+[← Progress](../../PROGRESS.md) · [References](../REFERENCES.md) · [Solutions](../../solutions/foundation/01-unix-utils/)
+
 Build seven classic Unix utilities in C and combine them into a single `utils` binary dispatched through a function pointer table.
 
 - **Platform:** Linux (`x86_64`), C17 and POSIX
-- **Default flags:** `-std=c17 -Wall -Wextra -Werror -g -O0` (add `-fsanitize=address,undefined` for debugging and leak checks)
+- **Default flags:** `-std=c17 -D_POSIX_C_SOURCE=200809L -Wall -Wextra -Werror -g -O0` (add `-fsanitize=address,undefined` for debugging and leak checks)
 - **Build dir:** `build/` (gitignored)
-- **References:** See [REFERENCES.md](../REFERENCES.md) for book abbreviations (`TLPI`, `CS:APP`, `K&R`, etc.)
+
+**Exercises:** [Ex 1 · `echo`](#ex-1--implement-echo-using-argc-and-argv-in-c) · [Ex 2 · Tests & GDB](#ex-2--write-regression-tests-and-debug-the-say-command) · [Ex 3 · `cat`](#ex-3--implement-cat-with-standard-input-and-output) · [Ex 4 · `wc`](#ex-4--implement-wc-with-a-word-counting-state-machine) · [Ex 5 · `hexdump`](#ex-5--implement-hexdump-with-hexadecimal-byte-formatting) · [Ex 6 · `head`](#ex-6--implement-head-with-buffered-file-input) · [Ex 7 · `cp`](#ex-7--implement-cp-with-posix-file-descriptors) · [Ex 8 · `grep`](#ex-8--implement-literal-substring-matching-for-grep) · [Final Project · `utils`](#final-project--combine-seven-unix-commands-with-a-function-pointer-table)
 
 ---
 
