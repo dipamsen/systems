@@ -28,7 +28,7 @@ To start with a clean slate, remove `solutions/` (`rm -rf solutions/`) and work 
 ## Repository Layout
 
 - [PROGRESS.md](PROGRESS.md) — track-by-track checklist linking to each project description and solution folder
-- `roadmap/` — standalone exercise problem statements and reading references
+- `roadmap/` — standalone exercise problem statements and [reading references](./roadmap/REFERENCES.md)
 - `solutions/` — my C/C++ implementations, Makefiles, and tests
 
 ## Environment & Build
