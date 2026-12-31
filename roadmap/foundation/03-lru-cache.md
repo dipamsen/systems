@@ -119,7 +119,7 @@ plum 1
 
 ## Final Project · Combine a hash table and a recency list for LRU eviction
 
-**Work in:** `lru/` (keep Ex 1–4 standalone and runnable; combine the pieces in `lru/`)
+**Work in:** `lru/`
 
 **Goal:** Build `lru`, a fixed-capacity LRU cache supporting `put <key> <val>`, `get <key>`, and `delete <key>` (string keys, integer values), combining:
 - **Fixed slot store** (bitmap from Ex 3) to bound storage

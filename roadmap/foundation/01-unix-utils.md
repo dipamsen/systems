@@ -235,7 +235,7 @@ green
 
 ## Final Project · Combine seven Unix commands with a function pointer table
 
-**Work in:** `utils/` (keep Ex 1–8 standalone and runnable; copy/adapt them into `utils/` for the combined build)
+**Work in:** `utils/`
 
 **Goal:** Build a single `build/utils` binary that dispatches to all 7 commands (`echo`, `cat`, `wc`, `hexdump`, `head`, `cp`, `grep`) via a **function pointer table**, using separate `.c`/`.h` files and a **`Makefile`**.
 

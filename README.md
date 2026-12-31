@@ -1,6 +1,6 @@
 # systems
 
-A hands-on, Linux-focused systems roadmap in C17 and C++20. Covers Unix utilities, memory allocators, and shells up to kernels, network servers, compilers, databases, and distributed systems through various projects and exercises. (Heavily based on [OSER](https://oser.cc), see credits below.)
+A hands-on, Linux-focused systems roadmap in C17 and C++20. Covers Unix utilities, memory allocators, and shells up to kernels, networking, compilers, databases, and distributed systems through various projects and exercises. (Heavily based on [OSER](https://oser.cc), see credits below.)
 
 See [PROGRESS.md](PROGRESS.md) for the full checklist across all 36 core projects.
 

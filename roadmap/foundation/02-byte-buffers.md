@@ -157,7 +157,7 @@ Inspect dynamic dependencies, exported symbol tables, and relocation entries for
 
 ## Final Project · Package `libbytes` and link a text-processing client
 
-**Work in:** `libbytes/` (keep Ex 1–4 standalone and runnable; package the library and clients in `libbytes/`)
+**Work in:** `libbytes/`
 
 **Goal:** Package your byte buffer, line reader, and field splitter into a static library **`libbytes.a`**, and link two separate client executables against it:
 1. **`pick`** (`./build/pick <field_num>`): prints the 1-based comma-separated field from every line of `stdin`.

@@ -56,7 +56,7 @@ Solutions: [`solutions/foundation/03-lru-cache/`](solutions/foundation/03-lru-ca
 - [ ] Ex 4 · Index cache entries with linear probing
 - [ ] **Final project · Combine a hash table and a recency list for LRU eviction**
 
-### F-4 · Unix shell with pipelines and job control
+### F-4 · [Unix shell with pipelines and job control](roadmap/foundation/04-unix-shell.md)
 Directory: `solutions/foundation/04-unix-shell/`
 
 - [ ] Ex 1 · Launch and wait for a child process with `fork` and `exec`
@@ -70,7 +70,7 @@ Directory: `solutions/foundation/04-unix-shell/`
 - [ ] Ex 9 · Build a shell syntax tree from postfix tokens *(optional)*
 - [ ] **Final project · Combine shell built-ins, redirection and pipelines in `msh`**
 
-### F-5 · Memory allocator library in C
+### F-5 · [Memory allocator library in C](roadmap/foundation/05-memory-allocator.md)
 Directory: `solutions/foundation/05-memory-allocator/`
 
 - [ ] Ex 1 · Implement aligned allocation and deallocation
@@ -80,7 +80,7 @@ Directory: `solutions/foundation/05-memory-allocator/`
 - [ ] Ex 5 · Build a polymorphic allocator interface with function pointers
 - [ ] **Final project · Build a word index with arena, pool and free-list allocators**
 
-### F-6 · Virtual memory and page replacement simulator
+### F-6 · [Virtual memory and page replacement simulator](roadmap/foundation/06-virtual-memory.md)
 Directory: `solutions/foundation/06-virtual-memory/`
 
 - [ ] Ex 1 · Trace CPU loads and memory access patterns
@@ -92,7 +92,7 @@ Directory: `solutions/foundation/06-virtual-memory/`
 - [ ] Ex 7 · Index virtual memory regions with a red-black tree *(optional)*
 - [ ] **Final project · Simulate address translation, page faults and eviction**
 
-### F-7 · Local publish-subscribe message broker
+### F-7 · [Local publish-subscribe message broker](roadmap/foundation/07-pubsub-broker.md)
 Directory: `solutions/foundation/07-pubsub-broker/`
 
 - [ ] Ex 1 · Control a worker process with POSIX signals
@@ -101,7 +101,7 @@ Directory: `solutions/foundation/07-pubsub-broker/`
 - [ ] Ex 4 · Synchronize a shared ring buffer with semaphores
 - [ ] **Final project · Route local messages by topic and handle slow subscribers**
 
-### F-8 · C++ resource management and binary record library
+### F-8 · [C++ resource management and binary record library](roadmap/foundation/08-binary-records.md)
 Directory: `solutions/foundation/08-binary-records/`
 
 - [ ] Ex 1 · Manage a file descriptor with a C++ RAII wrapper
@@ -113,7 +113,7 @@ Directory: `solutions/foundation/08-binary-records/`
 - [ ] Ex 7 · Compare C++ templates and `std::function` for record visitors *(optional)*
 - [ ] **Final project · Package `librecords` and call C code from C++**
 
-### F-9 · Parallel file search engine in C++
+### F-9 · [Parallel file search engine in C++](roadmap/foundation/09-parallel-search.md)
 Directory: `solutions/foundation/09-parallel-search/`
 
 - [ ] Ex 1 · Reverse input lines with `std::string` and `std::vector`
@@ -127,7 +127,7 @@ Directory: `solutions/foundation/09-parallel-search/`
 - [ ] Ex 9 · Compare mutex and lock-free multi-producer queues *(optional)*
 - [ ] **Final project · Search files in parallel with a worker pool and bounded queues**
 
-### F-10 · Multi-client TCP echo server with message framing
+### F-10 · [Multi-client TCP echo server with message framing](roadmap/foundation/10-tcp-echo-server.md)
 Directory: `solutions/foundation/10-tcp-echo-server/`
 
 - [ ] Ex 1 · Connect a TCP client and server over loopback
@@ -140,7 +140,9 @@ Directory: `solutions/foundation/10-tcp-echo-server/`
 
 ## Computer Architecture
 
-### ARCH-1 · A 16-bit CPU simulator
+*Relevant foundation:* [`F-2`](#f-2--c-library-for-byte-buffers-and-text-parsing) (buffers & parsing) · [`F-4`](#f-4--unix-shell-with-pipelines-and-job-control) (ELF & process maps) · [`F-6`](#f-6--virtual-memory-and-page-replacement-simulator) (address translation & TLB)
+
+### ARCH-1 · [A 16-bit CPU simulator](roadmap/computer-architecture/01-cpu-16bit.md)
 Directory: `solutions/computer-architecture/01-cpu-16bit/`
 
 - [ ] Ex 1 · Build an adder one bit at a time
@@ -169,7 +171,9 @@ Directory: `solutions/computer-architecture/03-pipelined-cpu/`
 
 ## Database Systems
 
-### DB-1 · A page-based B+ tree index
+*Relevant foundation:* [`F-3`](#f-3--least-recently-used-lru-cache-in-c) (hash tables & LRU) · [`F-5`](#f-5--memory-allocator-library-in-c) (arenas & pools) · [`F-8`](#f-8--c-resource-management-and-binary-record-library) (binary records & `mmap`) · [`F-9`](#f-9--parallel-file-search-engine-in-c) (concurrency)
+
+### DB-1 · [A page-based B+ tree index](roadmap/database-systems/01-bplus-tree.md)
 Directory: `solutions/database-systems/01-bplus-tree/`
 
 - [ ] Ex 1 · Encode and validate a leaf page
@@ -198,7 +202,9 @@ Directory: `solutions/database-systems/03-txn-scheduler/`
 
 ## Distributed Systems
 
-### DIST-1 · Journaled key-value store with crash recovery
+*Relevant foundation:* [`F-7`](#f-7--local-publish-subscribe-message-broker) (pub-sub & backpressure) · [`F-9`](#f-9--parallel-file-search-engine-in-c) (concurrency) · [`F-10`](#f-10--multi-client-tcp-echo-server-with-message-framing) (TCP framing & `poll`)
+
+### DIST-1 · [Journaled key-value store with crash recovery](roadmap/distributed-systems/01-journaled-kv.md)
 Directory: `solutions/distributed-systems/01-journaled-kv/`
 
 - [ ] Ex 1 · Encode and append binary journal records
@@ -244,7 +250,9 @@ Directory: `solutions/distributed-systems/05-fault-sim/`
 
 ## Languages and Runtimes
 
-### LANG-1 · An interpreter for a small expression language
+*Relevant foundation:* [`F-2`](#f-2--c-library-for-byte-buffers-and-text-parsing) (text parsing & views) · [`F-4`](#f-4--unix-shell-with-pipelines-and-job-control) (syntax trees) · [`F-5`](#f-5--memory-allocator-library-in-c) (memory allocators)
+
+### LANG-1 · [An interpreter for a small expression language](roadmap/languages-and-runtimes/01-interpreter.md)
 Directory: `solutions/languages-and-runtimes/01-interpreter/`
 
 - [ ] Ex 1 · Scan a line into tokens and byte ranges
@@ -273,8 +281,10 @@ Directory: `solutions/languages-and-runtimes/03-tracing-gc/`
 
 ## Networking
 
-### NET-1 · Reliable file transfer over UDP
-Directory: `solutions/networking/01-reliable-udp/`
+*Relevant foundation:* [`F-7`](#f-7--local-publish-subscribe-message-broker) (sockets & backpressure) · [`F-10`](#f-10--multi-client-tcp-echo-server-with-message-framing) (TCP framing, half-close & `poll`)
+
+### NET-1 · [Reliable file transfer over UDP](roadmap/networking/01-reliable-udp.md)
+Solutions: [`solutions/networking/01-reliable-udp/`](solutions/networking/01-reliable-udp/)
 
 - [ ] Ex 1 · Implement a UDP datagram echo service
 - [ ] Ex 2 · Encode DNS address queries and parse UDP replies
@@ -319,7 +329,9 @@ Directory: `solutions/networking/04-linux-monitor/`
 
 ## OS and Kernels
 
-### OS-1 · CPU scheduling policy simulator
+*Relevant foundation:* [`F-4`](#f-4--unix-shell-with-pipelines-and-job-control) (processes & signals) · [`F-5`](#f-5--memory-allocator-library-in-c) (memory allocators) · [`F-6`](#f-6--virtual-memory-and-page-replacement-simulator) (virtual memory & page faults) · [`F-7`](#f-7--local-publish-subscribe-message-broker) (IPC)
+
+### OS-1 · [CPU scheduling policy simulator](roadmap/os-and-kernels/01-cpu-scheduler.md)
 Directory: `solutions/os-and-kernels/01-cpu-scheduler/`
 
 - [ ] Ex 1 · Simulate first-come, first-served and round-robin scheduling
@@ -392,9 +404,11 @@ Directory: `solutions/os-and-kernels/08-linux-regression/`
 
 ## Systems Performance
 
+*Relevant foundation:* [`F-5`](#f-5--memory-allocator-library-in-c) (allocators) · [`F-6`](#f-6--virtual-memory-and-page-replacement-simulator) (memory access patterns & TLB) · [`F-9`](#f-9--parallel-file-search-engine-in-c) (atomics & false sharing)
+
 - **Shared:** [`OS-1`](#os-1--cpu-scheduling-policy-simulator) *CPU scheduling policy simulator* (tracked under OS and Kernels)
 
-### PERF-1 · CPU and SIMD optimization of a word counter
+### PERF-1 · [CPU and SIMD optimization of a word counter](roadmap/systems-performance/01-simd-word-count.md)
 Directory: `solutions/systems-performance/01-simd-word-count/`
 
 - [ ] Ex 1 · Call an ARM64 or x86-64 assembly routine from C
