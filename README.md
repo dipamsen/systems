@@ -29,7 +29,7 @@ To start with a clean slate, remove `solutions/` (`rm -rf solutions/`) and work 
 
 - [PROGRESS.md](PROGRESS.md) — track-by-track checklist linking to each project description and solution folder
 - `roadmap/` — standalone exercise problem statements and reading references
-- `solutions/` — C17 / C++20 implementations, fixtures, Makefiles, and tests
+- `solutions/` — my C/C++ implementations, Makefiles, and tests
 
 ## Environment & Build
 
