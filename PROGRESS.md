@@ -151,7 +151,7 @@ Directory: `solutions/computer-architecture/01-cpu-16bit/`
 - [ ] Ex 4 · Execute one instruction and report its effects
 - [ ] **Final project · Run and trace a complete machine program**
 
-### ARCH-2 · An assembler and static linker
+### ARCH-2 · [An assembler and static linker](roadmap/computer-architecture/02-assembler-linker.md)
 Directory: `solutions/computer-architecture/02-assembler-linker/`
 
 - [ ] Ex 1 · Translate assembly with numeric operands
@@ -160,7 +160,7 @@ Directory: `solutions/computer-architecture/02-assembler-linker/`
 - [ ] Ex 4 · Place modules and apply fixups
 - [ ] **Final project · Link two modules and run the resulting image**
 
-### ARCH-3 · A pipelined CPU simulator
+### ARCH-3 · [A pipelined CPU simulator](roadmap/computer-architecture/03-pipelined-cpu.md)
 Directory: `solutions/computer-architecture/03-pipelined-cpu/`
 
 - [ ] Ex 1 · Move independent instructions through three stages
@@ -182,7 +182,7 @@ Directory: `solutions/database-systems/01-bplus-tree/`
 - [ ] Ex 4 · Scan across linked leaves
 - [ ] **Final project · Reopen and audit a searchable index image**
 
-### DB-2 · A relational query engine
+### DB-2 · [A relational query engine](roadmap/database-systems/02-query-engine.md)
 Directory: `solutions/database-systems/02-query-engine/`
 
 - [ ] Ex 1 · Pull rows through a scan and a filter
@@ -191,7 +191,7 @@ Directory: `solutions/database-systems/02-query-engine/`
 - [ ] Ex 4 · Count matches by group and sort the result
 - [ ] **Final project · Explain three plans for the same query**
 
-### DB-3 · A transaction scheduler and deadlock detector
+### DB-3 · [A transaction scheduler and deadlock detector](roadmap/database-systems/03-txn-scheduler.md)
 Directory: `solutions/database-systems/03-txn-scheduler/`
 
 - [ ] Ex 1 · Build a conflict graph from a history
@@ -214,7 +214,7 @@ Directory: `solutions/distributed-systems/01-journaled-kv/`
 - [ ] Ex 5 · Filter key lookups with a Bloom filter
 - [ ] **Final project · Build a key-value store with journal replay and compaction**
 
-### DIST-2 · Primary-backup key-value replication
+### DIST-2 · [Primary-backup key-value replication](roadmap/distributed-systems/02-primary-backup.md)
 Directory: `solutions/distributed-systems/02-primary-backup/`
 
 - [ ] Ex 1 · Deduplicate retried counter updates with request IDs
@@ -222,7 +222,7 @@ Directory: `solutions/distributed-systems/02-primary-backup/`
 - [ ] Ex 3 · Test client retries with delayed and lost replies
 - [ ] **Final project · Replicate a key-value service and test ambiguous write outcomes**
 
-### DIST-3 · Raft consensus for a replicated key-value store
+### DIST-3 · [Raft consensus for a replicated key-value store](roadmap/distributed-systems/03-raft-kv.md)
 Directory: `solutions/distributed-systems/03-raft-kv/`
 
 - [ ] Ex 1 · Simulate Raft leader elections
@@ -230,7 +230,7 @@ Directory: `solutions/distributed-systems/03-raft-kv/`
 - [ ] Ex 3 · Recover Raft state across crashes and leadership changes
 - [ ] **Final project · Implement linearizable key-value operations with Raft**
 
-### DIST-4 · Sharded key-value store with range migration
+### DIST-4 · [Sharded key-value store with range migration](roadmap/distributed-systems/04-sharded-kv.md)
 Directory: `solutions/distributed-systems/04-sharded-kv/`
 
 - [ ] Ex 1 · Assign keys to shards with consistent hashing
@@ -238,7 +238,7 @@ Directory: `solutions/distributed-systems/04-sharded-kv/`
 - [ ] Ex 3 · Migrate a key range between shards
 - [ ] **Final project · Benchmark a sharded key-value store under skewed workloads**
 
-### DIST-5 · Deterministic distributed systems test harness
+### DIST-5 · [Deterministic distributed systems test harness](roadmap/distributed-systems/05-fault-sim.md)
 Directory: `solutions/distributed-systems/05-fault-sim/`
 
 - [ ] Ex 1 · Replay distributed events with a virtual clock
@@ -261,7 +261,7 @@ Directory: `solutions/languages-and-runtimes/01-interpreter/`
 - [ ] Ex 4 · Evaluate a resolved tree with explicit arithmetic rules
 - [ ] **Final project · Run a line-oriented interpreter with diagnostics**
 
-### LANG-2 · A bytecode compiler and virtual machine
+### LANG-2 · [A bytecode compiler and virtual machine](roadmap/languages-and-runtimes/02-bytecode-vm.md)
 Directory: `solutions/languages-and-runtimes/02-bytecode-vm/`
 
 - [ ] Ex 1 · Run an arithmetic stack machine
@@ -270,7 +270,7 @@ Directory: `solutions/languages-and-runtimes/02-bytecode-vm/`
 - [ ] Ex 4 · Reject inconsistent stack states before execution
 - [ ] **Final project · Compare the compiler and interpreter on the same inputs**
 
-### LANG-3 · A tracing garbage collector
+### LANG-3 · [A tracing garbage collector](roadmap/languages-and-runtimes/03-tracing-gc.md)
 Directory: `solutions/languages-and-runtimes/03-tracing-gc/`
 
 - [ ] Ex 1 · Allocate tagged pairs in a fixed heap
@@ -293,7 +293,7 @@ Solutions: [`solutions/networking/01-reliable-udp/`](solutions/networking/01-rel
 - [ ] Ex 5 · Simulate a sliding window with selective retransmission
 - [ ] **Final project · Transfer files over UDP with a sliding window and retransmissions**
 
-### NET-2 · Offline packet capture and flow analyzer
+### NET-2 · [Offline packet capture and flow analyzer](roadmap/networking/02-packet-analyzer.md)
 Directory: `solutions/networking/02-packet-analyzer/`
 
 - [ ] Ex 1 · Decode Ethernet and ARP records from a packet capture
@@ -305,7 +305,7 @@ Directory: `solutions/networking/02-packet-analyzer/`
 - [ ] Ex 7 · Track host connectivity with union-find *(optional)*
 - [ ] **Final project · Reconstruct network flows and protocol timelines from packet captures**
 
-### NET-3 · Event-driven HTTP/1.1 file server
+### NET-3 · [Event-driven HTTP/1.1 file server](roadmap/networking/03-http-server.md)
 Directory: `solutions/networking/03-http-server/`
 
 - [ ] Ex 1 · Parse incremental HTTP/1.1 requests
@@ -316,7 +316,7 @@ Directory: `solutions/networking/03-http-server/`
 - [ ] Ex 6 · Verify an HTTPS server certificate and hostname *(optional)*
 - [ ] **Final project · Serve HTTP files with an event loop and worker threads**
 
-### NET-4 · Linux process, TCP and scheduler monitor
+### NET-4 · [Linux process, TCP and scheduler monitor](roadmap/networking/04-linux-monitor.md)
 Directory: `solutions/networking/04-linux-monitor/`
 
 - [ ] Ex 1 · Sample Linux process CPU, memory and context switches
@@ -340,7 +340,7 @@ Directory: `solutions/os-and-kernels/01-cpu-scheduler/`
 - [ ] Ex 4 · Simulate priority inversion and priority inheritance
 - [ ] **Final project · Compare round-robin and feedback queue scheduling on task traces**
 
-### OS-2 · Process monitoring and scheduling in xv6
+### OS-2 · [Process monitoring and scheduling in xv6](roadmap/os-and-kernels/02-xv6-monitor.md)
 Directory: `solutions/os-and-kernels/02-xv6-monitor/`
 
 - [ ] Ex 1 · Trace xv6 boot and shell startup in QEMU
@@ -351,7 +351,7 @@ Directory: `solutions/os-and-kernels/02-xv6-monitor/`
 - [ ] Ex 6 · Inspect Linux namespaces and cgroup resource limits *(optional)*
 - [ ] **Final project · Monitor process dispatches and sleeps under two xv6 schedulers**
 
-### OS-3 · Buddy and slab allocator simulator
+### OS-3 · [Buddy and slab allocator simulator](roadmap/os-and-kernels/03-buddy-slab-allocator.md)
 Directory: `solutions/os-and-kernels/03-buddy-slab-allocator/`
 
 - [ ] Ex 1 · Track physical page allocation with a bitmap
@@ -359,7 +359,7 @@ Directory: `solutions/os-and-kernels/03-buddy-slab-allocator/`
 - [ ] Ex 3 · Implement a slab cache for fixed-size objects
 - [ ] **Final project · Combine buddy page allocation with slab object caches**
 
-### OS-4 · Block-based filesystem in a disk image
+### OS-4 · [Block-based filesystem in a disk image](roadmap/os-and-kernels/04-disk-filesystem.md)
 Directory: `solutions/os-and-kernels/04-disk-filesystem/`
 
 - [ ] Ex 1 · Identify hard links by walking a directory tree
@@ -368,7 +368,7 @@ Directory: `solutions/os-and-kernels/04-disk-filesystem/`
 - [ ] Ex 4 · Map directory entries to inodes and data blocks
 - [ ] **Final project · Implement file storage and hard links in a disk image**
 
-### OS-5 · Linux character device for system status snapshots
+### OS-5 · [Linux character device for system status snapshots](roadmap/os-and-kernels/05-linux-status-dev.md)
 Directory: `solutions/os-and-kernels/05-linux-status-dev/`
 
 - [ ] Ex 1 · Build, load and unload a Linux kernel module
@@ -376,7 +376,7 @@ Directory: `solutions/os-and-kernels/05-linux-status-dev/`
 - [ ] Ex 3 · Implement a read-only Linux character device
 - [ ] **Final project · Expose per-open status snapshots through a Linux device**
 
-### OS-6 · Linux character driver with a shared byte queue
+### OS-6 · [Linux character driver with a shared byte queue](roadmap/os-and-kernels/06-linux-queue-driver.md)
 Directory: `solutions/os-and-kernels/06-linux-queue-driver/`
 
 - [ ] Ex 1 · Implement device reads and writes for a single message
@@ -384,7 +384,7 @@ Directory: `solutions/os-and-kernels/06-linux-queue-driver/`
 - [ ] Ex 3 · Cancel delayed kernel work during module removal
 - [ ] **Final project · Integrate blocking I/O, polling and a kernel byte queue**
 
-### OS-7 · Linux kernel patch for per-CPU statistics
+### OS-7 · [Linux kernel patch for per-CPU statistics](roadmap/os-and-kernels/07-linux-percpu-patch.md)
 Directory: `solutions/os-and-kernels/07-linux-percpu-patch/`
 
 - [ ] Ex 1 · Build and boot an ARM64 Linux kernel in QEMU
@@ -394,7 +394,7 @@ Directory: `solutions/os-and-kernels/07-linux-percpu-patch/`
 - [ ] Ex 5 · Trace ARM64 exceptions and interrupts in QEMU *(optional)*
 - [ ] **Final project · Add a per-CPU procfs report to Linux and prepare a patch series**
 
-### OS-8 · Linux kernel regression and rollback testing *(optional project)*
+### OS-8 · [Linux kernel regression and rollback testing](roadmap/os-and-kernels/08-linux-regression.md) *(optional project)*
 Directory: `solutions/os-and-kernels/08-linux-regression/`
 
 - [ ] Ex 1 · Automate Linux guest boot and kernel version checks *(optional)*

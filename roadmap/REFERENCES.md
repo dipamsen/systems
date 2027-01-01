@@ -18,11 +18,16 @@ Key for the abbreviated book and manual references used across `roadmap/`.
 | **DDIA** | *Designing Data-Intensive Applications* | Martin Kleppmann · 1st ed., 2017 | Print / ebook |
 | **ODS** | [*Open Data Structures*](https://opendatastructures.org/) | Pat Morin · online edition | Free online |
 | **Algorithms (Erickson)** | [*Algorithms*](https://jeffe.cs.illinois.edu/teaching/algorithms/) | Jeff Erickson · 1st ed. | Free online |
+| **Algorithms (Sedgewick and Wayne)** | *Algorithms* | Robert Sedgewick & Kevin Wayne · 4th ed. | Print / ebook |
 | **CII** | *C Interfaces and Implementations* | David R. Hanson · 1996 | Print / ebook |
 | **LKD** | *Linux Kernel Development* | Robert Love · 3rd ed. | Print / ebook |
+| **Linux Device Drivers** | [*Linux Device Drivers*](https://lwn.net/Kernel/LDD3/) | Jonathan Corbet, Alessandro Rubini & Greg Kroah-Hartman · 3rd ed. | Free PDFs |
+| **Linux Virtual Memory** | [*Understanding the Linux Virtual Memory Manager*](https://www.kernel.org/doc/gorman/html/understand/) | Mel Gorman · 2004 | Free chapters |
+| **Kernel Module Guide** | [*The Linux Kernel Module Programming Guide*](https://sysprog21.github.io/lkmpg/) | Peter Jay Salzman et al. · sysprog21 | Free online |
 | **Kurose & Ross** | *Computer Networking: A Top-Down Approach* | James Kurose & Keith Ross · 8th ed. | Print / ebook |
 | **Systems Performance** | *Systems Performance: Enterprise and the Cloud* | Brendan Gregg · 2nd ed. | Print / ebook |
 | **Site Reliability Engineering** | [*Site Reliability Engineering*](https://sre.google/sre-book/table-of-contents/) | Betsy Beyer et al. · 2016 | Free online |
+| **The Site Reliability Workbook** | [*The Site Reliability Workbook*](https://sre.google/workbook/canarying-releases/) | Betsy Beyer et al., eds. · 2018 | Free chapters |
 | **The Fuzzing Book** | [*The Fuzzing Book*](https://www.fuzzingbook.org/) | Andreas Zeller et al. · online | Free online |
 | **A Tour of C++** | *A Tour of C++* | Bjarne Stroustrup · 3rd ed. | Print / ebook |
 | **Effective Modern C++** | *Effective Modern C++* | Scott Meyers · 1st ed. | Print / ebook |
