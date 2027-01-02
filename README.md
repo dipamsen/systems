@@ -23,7 +23,11 @@ The roadmap is organized into a **Foundation** core (`F-1`–`F-10`) and seven s
 
 Work through the **Foundation** track first, then pick whichever specialization tracks you care about in any order. You can also jump straight into any individual project that looks interesting!
 
-To start with a clean slate, remove `solutions/` (`rm -rf solutions/`) and work from [PROGRESS.md](PROGRESS.md) and `roadmap/`.
+To follow along with a clean slate, clone the [`starter`](https://github.com/dipamsen/systems/tree/starter) branch:
+
+```sh
+git clone -b starter --single-branch https://github.com/dipamsen/systems.git
+```
 
 ## Repository Layout
 
