@@ -23,13 +23,13 @@ The roadmap is organized into a **Foundation** core (`F-1`–`F-10`) and seven s
 
 Work through the **Foundation** track first, then pick whichever specialization tracks you care about in any order. You can also jump straight into any individual project that looks interesting!
 
-Create project directories under `solutions/` as you go (matching the paths in [PROGRESS.md](PROGRESS.md)) and check off items as you complete them. For reference solutions, see the `master` branch.
+Create project directories under `solutions/` as you go (matching the paths in [PROGRESS.md](PROGRESS.md)) and check off items as you complete them.
 
 ## Repository Layout
 
 - [PROGRESS.md](PROGRESS.md) — track-by-track checklist linking to each project description and solution folder
 - `roadmap/` — standalone exercise problem statements and [reading references](./roadmap/REFERENCES.md)
-- `solutions/` — your C/C++ implementations, Makefiles, and tests (create as you go)
+- `solutions/` — your C/C++ implementations, Makefiles, and tests
 
 ## Environment & Build
 
